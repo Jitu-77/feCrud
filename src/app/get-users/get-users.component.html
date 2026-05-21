@@ -1,0 +1,29 @@
+<!-- <div>
+    @for (item of userList;track item.id){
+        <div style="display: flex;flex-direction : column;width: 150px;height: 150px;background-color: aqua;">
+            <p>{{item.firstName}}</p>
+            <p>{{item.lastName}}</p>
+        </div>
+    }
+</div> -->
+
+
+<div style="display: flex; gap: 10px; flex-wrap: wrap;">
+    
+    @for (item of userList; track item.id) {
+
+        <div style="
+            display: flex;
+            flex-direction: column;
+            width: 150px;
+            height: 150px;
+            background-color: aqua;
+            padding: 10px;
+        " (click)="onDivClick(item)">
+            <p>{{ item.firstName }}</p>
+            <p>{{ item.lastName }}</p>
+        </div>
+
+    }
+
+</div>

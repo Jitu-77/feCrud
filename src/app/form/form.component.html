@@ -1,0 +1,43 @@
+
+<div class="centre">
+    <form
+      [formGroup]="userForm"
+      (ngSubmit)="onSubmit()"
+      style="
+        display: flex;
+        flex-direction: column;
+        width: 300px;
+        gap: 10px;
+      "
+    >
+    
+      <input
+        type="text"
+        placeholder="First Name"
+        formControlName="firstName"
+      />
+    
+      <input
+        type="text"
+        placeholder="Last Name"
+        formControlName="lastName"
+      />
+    
+      <input
+        type="text"
+        placeholder="Nick Name"
+        formControlName="nickName"
+      />
+    
+      <input
+        type="password"
+        placeholder="Password"
+        formControlName="password"
+      />
+    
+      <button type="submit">
+        Submit
+      </button>
+    
+    </form>
+</div>
